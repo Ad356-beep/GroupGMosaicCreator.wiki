@@ -101,6 +101,6 @@ Example 1 — Solid-Block Mosaic
 <img width="1122" height="1402" alt="Golden Grin_ Jabber’s Gritty Reach" src="https://github.com/user-attachments/assets/817b4fe7-a91b-4b54-be39-ec27aab088c7" />
 <img width="1122" height="1402" alt="jabber" src="https://github.com/user-attachments/assets/cd2d1145-da33-4ed6-b52a-e0de851a90bf" />
 
-Example 2 — Triangle Mosaic
+Example 2 — Image Mosaic
 
 <img width="1122" height="1402" alt="imagemosaic" src="https://github.com/user-attachments/assets/3bf635f1-cf66-4dff-9912-97db1400a61f" />
