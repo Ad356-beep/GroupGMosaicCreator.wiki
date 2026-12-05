@@ -3,7 +3,9 @@ Welcome to the GroupGMosaicCreator wiki!
 The application supports two main types of mosaics: solid-block mosaics and picture mosaics. Solid-block mosaics divide the original image into smaller regions and replace each region with its average RGB color. Picture mosaics use a collection of images to recreate the original picture by matching the average colors of the source blocks with images in the palette.
 
 We also implemented additional features that allow users to customize the resulting mosaics, including triangle blocks, zoom controls, black-and-white conversion, and image palette management.
+
 Project Specifications: https://westga.view.usg.edu/d2l/lms/dropbox/user/folder_submit_files.d2l?ou=3593625&db=4969172
+
 Part 1 — Basic Mosaic Functionality
 
 The following features have been implemented:
@@ -15,12 +17,14 @@ Solid-Block Mosaic Generation: The application divides an image into square bloc
 Grid Size Selection: Users can specify different grid sizes to control the appearance of the resulting mosaic.
 
 Grid Display: A white grid can be displayed over the original image. Users can turn the grid on and off.
+
 ////
 Implemented in part 3.
 Picture Mosaic Generation: Users can load a folder of images into an image palette. The application compares average RGB values to select images for the mosaic.
 
 Mosaic Type Selection: Users can choose between solid-block and picture mosaics. 
 ////
+
 Image Saving: Generated mosaics can be saved in supported image formats.
 
 Part 2 — Additional Functionality
