@@ -61,42 +61,37 @@ An option intended to prevent adjacent duplicate images.
 ## Team Contributions
 
 ### Abdulazeez
+I worked on implementing the solid-block mosaic algorithm, which calculates the average RGB values of each block in the source image and uses those values to generate the resulting mosaic.
 
-My contributions were primarily focused on the solid-block mosaic functionality and additional image customization features.
+I also extended the algorithm to support triangle mosaics. This required dividing each square block into two triangles and calculating their average RGB values separately.
 
-I worked on implementing the algorithm used to generate solid-block mosaics. This involved reading the pixels of the source image, dividing the image into blocks, calculating the average RGB values within each block, and producing the resulting mosaic.
+Other functionality I worked on includes:
 
-I also worked on extending this algorithm to support triangle mosaics. The implementation separates each square into two triangles and calculates their average colors independently.
+Zoom in, zoom out, and scale-to-fit functionality.
 
-In addition to the mosaic generation logic, I worked on several GUI features:
+Grid overlays for square and triangle mosaics.
 
-Implementing zoom in, zoom out, and scale-to-fit functionality.
+The option to display or hide grid lines.
 
-Implementing the grid overlay for square and triangle mosaics.
+Black-and-white conversion.
 
-Allowing users to toggle grid visibility.
-
-Implementing black-and-white conversion for generated mosaics.
-
-Connecting mosaic generation and image display functionality to the interface.
-
-These features allow users to customize the appearance of their mosaics and compare the generated results with the original image.
+Connecting mosaic generation to the GUI.
 
 ### Andrew
 
-Andrew's contributions were the image palette and picture mosaic functionality.
+Andrew worked on the picture mosaic generation and image palette functionality.
 
-This area of the project included loading collections of images, calculating their average RGB values, and using color comparisons to determine which images should be placed in the resulting picture mosaic.
+His work included:
 
-The image palette functionality also includes:
+Loading images from a selected folder into the palette.
 
-Loading multiple images from a selected folder.
+Calculating the average RGB values of palette images.
 
-Adding and removing individual palette images.
+Matching palette images to blocks of the source image.
 
-Managing image usage and attempting to prevent adjacent duplicate tiles.
+Adding and removing images from the palette.
 
-This functionality allows the application to create mosaics using actual images rather than only solid colors.
+Managing image usage and reducing adjacent duplicate images.
 
 ## Example 1 — Solid-Block Mosaic
 <img width="122" height="102" alt="Golden Grin_ Jabber’s Gritty Reach" src="https://github.com/user-attachments/assets/817b4fe7-a91b-4b54-be39-ec27aab088c7" />
