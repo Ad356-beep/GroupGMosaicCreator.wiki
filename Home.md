@@ -35,6 +35,7 @@ Triangle Mosaics: Solid-block mosaics can be generated using triangles instead o
 Triangle Grid Display: The grid displays diagonal lines when triangle blocks are selected.
 
 Black-and-White Conversion: Generated mosaics can be displayed and saved in grayscale.
+
 Part 3 — Image Palette Functionality
 
 The project also includes functionality for managing the image palette.
@@ -76,6 +77,7 @@ Connecting mosaic generation and image display functionality to the interface.
 These features allow users to customize the appearance of their mosaics and compare the generated results with the original image.
 
 Andrew
+
 Andrew's contributions were the image palette and picture mosaic functionality.
 
 This area of the project included loading collections of images, calculating their average RGB values, and using color comparisons to determine which images should be placed in the resulting picture mosaic.
